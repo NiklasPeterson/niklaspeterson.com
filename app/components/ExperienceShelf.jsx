@@ -153,7 +153,7 @@ export default function ExperienceShelf() {
                 </>
               ) : null}
             </h3>
-            <p className="mt-3 text-lg leading-relaxed md:text-balance">
+            <p className="mt-1 text-base leading-relaxed md:text-lg md:text-balance">
               {story.summary}
             </p>
           </article>
