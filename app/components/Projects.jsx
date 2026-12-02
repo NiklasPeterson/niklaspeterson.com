@@ -38,7 +38,7 @@ export default function Projects({ projects = [] }) {
   return (
     <>
       <section
-        className="flex flex-wrap gap-12 px-4 pb-24 md:px-20 md:pb-32"
+        className="flex flex-wrap gap-12 px-4 pb-32 md:px-20 md:pb-48"
         aria-labelledby="selected-work-heading"
       >
         <h2 id="selected-work-heading" className="sr-only">

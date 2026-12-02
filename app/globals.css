@@ -119,6 +119,86 @@
   }
 }
 
+.experience-content {
+  --experience-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.experience-company-logo {
+  position: relative;
+  transition: transform 200ms var(--experience-ease-out);
+}
+
+.experience-company-logo::before {
+  @apply rounded-3xl shadow-lg shadow-zinc-950/10 md:rounded-4xl dark:shadow-black/30;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms var(--experience-ease-out);
+}
+
+.experience-chapter-button[data-active="true"]
+  .experience-company-logo::before {
+  opacity: 1;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .experience-badge {
+    transition: transform 100ms var(--experience-ease-out);
+  }
+
+  .experience-chapter-button:active .experience-badge,
+  .experience-product:active .experience-badge {
+    transform: scale(0.97);
+  }
+}
+
+.experience-product {
+  cursor: pointer;
+}
+
+.experience-product-artwork {
+  transition: transform 200ms var(--experience-ease-out);
+}
+
+.experience-chapter:focus-within {
+  z-index: 20;
+}
+
+@media (min-width: 1024px) {
+  .experience-chapter + .experience-chapter {
+    margin-left: -16px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .experience-chapter:hover {
+    z-index: 20;
+  }
+}
+
+.experience-summary {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: none;
+}
+
+.experience-summary[data-active="true"] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity 160ms var(--experience-ease-out);
+}
+
+.experience-content[data-input="keyboard"] .experience-company-logo,
+.experience-content[data-input="keyboard"] .experience-company-logo::before,
+.experience-content[data-input="keyboard"] .experience-product-artwork,
+.experience-content[data-input="keyboard"] .experience-summary {
+  transition: none;
+}
+
 @keyframes draw {
   to {
     stroke-dashoffset: 0;
@@ -145,6 +225,13 @@ svg#logo path {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .experience-company-logo,
+  .experience-badge,
+  .experience-product-artwork {
+    transform: none !important;
+    transition: none;
+  }
+
   .animate-fadeUp,
   svg#logo path {
     animation: none;
