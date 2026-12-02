@@ -29,7 +29,10 @@ export default function Header() {
         <span className="font-semibold text-primary">
           Staff Product Designer at LottieFiles
         </span>
-        . In my free time, I’m building{" "}
+        .
+      </p>
+      <p className="max-w-4xl text-xl text-pretty md:text-2xl">
+        In my free time, I’m building{" "}
         <a
           href="https://apps.apple.com/app/hydrify/id6450311759"
           target="_blank"
