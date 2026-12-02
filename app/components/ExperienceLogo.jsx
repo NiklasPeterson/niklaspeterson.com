@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-export default function ExperienceLogo({ logo, initials, size = "small" }) {
+export default function ExperienceLogo({ id, logo, initials, size = "small" }) {
   const large = size === "large";
   return (
     <span
@@ -13,7 +13,7 @@ export default function ExperienceLogo({ logo, initials, size = "small" }) {
           alt=""
           width={large ? 128 : 48}
           height={large ? 128 : 48}
-          className="size-full object-contain"
+          className={`size-full object-contain${id === "bueno" ? " p-1" : ""}`}
         />
       ) : (
         initials

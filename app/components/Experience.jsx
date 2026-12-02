@@ -6,7 +6,7 @@ export default function Experience() {
     <section
       aria-label="Work experience"
       id="experience"
-      className="mx-auto mt-6 w-full max-w-216 md:mt-8"
+      className="mx-auto mt-6 w-full max-w-216 md:mt-12"
     >
       <FadeIn>
         <ExperienceShelf />

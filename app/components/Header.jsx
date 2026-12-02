@@ -24,10 +24,12 @@ export default function Header() {
         Bringing digital products to life with pixels and code
       </h1>
       <p className="max-w-4xl text-xl text-pretty md:text-2xl">
-        I’m Niklas Peterson, a product designer and design engineer from Sweden. Most recently, I was a <span className="font-semibold text-primary">Staff Product Designer at LottieFiles</span>.
-      </p>
-      <p className="text-lg md:text-xl">
-        In my free time I’m building{" "}
+        I’m Niklas Peterson, a product designer and design engineer from Sweden.
+        Most recently, I was a{" "}
+        <span className="font-semibold text-primary">
+          Staff Product Designer at LottieFiles
+        </span>
+        . In my free time, I’m building{" "}
         <a
           href="https://apps.apple.com/app/hydrify/id6450311759"
           target="_blank"
@@ -47,7 +49,8 @@ export default function Header() {
             hasTrailingSpacing={false}
             images={[previewImage3, previewImage4, previewImage5]}
           />
-        </a>.
+        </a>
+        .
       </p>
     </FadeIn>
   );

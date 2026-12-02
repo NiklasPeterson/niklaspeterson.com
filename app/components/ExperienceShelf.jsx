@@ -101,15 +101,15 @@ export default function ExperienceShelf() {
                 </button>
                 <label
                   htmlFor={`${panelId}-${entry.id}`}
-                  className="mt-5 flex min-h-12 cursor-pointer flex-col text-center"
+                  className="mt-3 flex min-h-12 cursor-pointer flex-col text-center md:mt-5"
                 >
                   <span
-                    className={`text-sm leading-snug font-medium ${active ? "text-primary" : "text-muted"}`}
+                    className={`text-base leading-snug font-medium ${active ? "text-primary" : "text-muted"}`}
                   >
                     {label}
                   </span>
                   {entry.dates ? (
-                    <span className="mt-0.5 text-xs leading-normal text-muted">
+                    <span className="mt-0.5 text-sm leading-normal text-muted">
                       {entry.dates}
                     </span>
                   ) : null}
