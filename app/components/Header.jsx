@@ -24,7 +24,7 @@ export default function Header() {
         Bringing digital products to life with pixels and code
       </h1>
       <p className="max-w-4xl text-xl text-pretty md:text-2xl">
-        I’m Niklas Peterson, a product designer and design engineer from Sweden.
+        I’m Niklas Peterson, a product designer and creator from Sweden.
         Most recently, I was a{" "}
         <span className="font-semibold text-primary">
           Staff Product Designer at LottieFiles
