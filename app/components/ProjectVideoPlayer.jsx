@@ -20,7 +20,30 @@ export default function ProjectVideoPlayer({ media, className = "" }) {
   const [showMobileControls, setShowMobileControls] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
+  const [shouldLoad, setShouldLoad] = useState(false);
   const reduceMotion = useReducedMotion();
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    if (!("IntersectionObserver" in window)) {
+      const frame = window.requestAnimationFrame(() => setShouldLoad(true));
+      return () => window.cancelAnimationFrame(frame);
+    }
+
+    // Keep the source absent until nearby, including inside the scrollable modal.
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        setShouldLoad(true);
+        observer.disconnect();
+      },
+      { rootMargin: "200px 0px" },
+    );
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     if (reduceMotion) videoRef.current?.pause();
@@ -146,16 +169,17 @@ export default function ProjectVideoPlayer({ media, className = "" }) {
       <video
         ref={videoRef}
         className={`${className} ${showControls ? "md:cursor-pointer" : ""} ${cropEdges ? "scale-[1.004]" : ""}`}
-        src={media.url}
+        src={shouldLoad ? media.url : undefined}
         poster={media.poster}
         width={media.width}
         height={media.height}
+        style={{ aspectRatio: `${media.width} / ${media.height}` }}
         aria-label={media.alt || undefined}
-        autoPlay={!reduceMotion}
+        autoPlay={shouldLoad && !reduceMotion}
         muted
         loop={!reduceMotion}
         playsInline
-        preload="metadata"
+        preload={shouldLoad ? "metadata" : "none"}
         onClick={showControls ? handleVideoClick : undefined}
         onPlay={() => setIsPlaying(true)}
         onPause={() => setIsPlaying(false)}
