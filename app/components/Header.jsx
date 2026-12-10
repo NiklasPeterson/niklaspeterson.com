@@ -13,13 +13,15 @@ export default function Header() {
       desktopOnly
       className="h-content relative z-1 flex flex-col justify-center gap-4 overflow-visible px-4 pt-20 pb-24 md:px-20 md:py-32"
     >
-      <div className="inline-flex w-fit items-center gap-2 rounded-full bg-zinc-200/60 px-3 py-1.5 text-sm font-medium text-primary dark:bg-zinc-800">
-        <span
-          className="relative size-2 rounded-full bg-emerald-500 after:absolute after:inset-0 after:animate-ping after:rounded-full after:bg-emerald-500 after:opacity-60 after:content-[''] after:[animation-duration:1.8s] after:[animation-timing-function:cubic-bezier(0,0,0.35,1)] motion-reduce:after:animate-none"
-          aria-hidden="true"
-        />
-        <span>Open for work</span>
-      </div>
+      {/*
+        <div className="inline-flex w-fit items-center gap-2 rounded-full bg-zinc-200/60 px-3 py-1.5 text-sm font-medium text-primary dark:bg-zinc-800">
+          <span
+            className="relative size-2 rounded-full bg-emerald-500 after:absolute after:inset-0 after:animate-ping after:rounded-full after:bg-emerald-500 after:opacity-60 after:content-[''] after:[animation-duration:1.8s] after:[animation-timing-function:cubic-bezier(0,0,0.35,1)] motion-reduce:after:animate-none"
+            aria-hidden="true"
+          />
+          <span>Open for work</span>
+        </div>
+      */}
       <h1 className="max-w-4xl text-4xl leading-tight font-semibold text-pretty text-primary md:text-6xl">
         Bringing digital products to life with pixels and code
       </h1>
