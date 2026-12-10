@@ -65,7 +65,7 @@ export default function ProjectThumbnailVideo({
           (className || "")
         }
         style={{ opacity: playing && !reduceMotion ? 1 : 0 }}
-        src={shouldLoad ? media.url : undefined}
+        src={shouldLoad ? media.previewUrl || media.url : undefined}
         width={media.width}
         height={media.height}
         muted

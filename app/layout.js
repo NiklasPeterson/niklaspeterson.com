@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import AnalyticsTracker from "./components/AnalyticsTracker";
@@ -106,7 +105,6 @@ export default function RootLayout({ children }) {
       >
         {children}
         <AnalyticsTracker />
-        <Analytics />
       </body>
     </html>
   );

@@ -160,6 +160,7 @@ function ProjectMedia({ media, title, priority, contained }) {
     />
   ) : (
     <ProjectVideoPlayer
+      key={media.url}
       media={media}
       className={`${contained ? "h-full object-contain" : "h-auto"} w-full`}
     />
