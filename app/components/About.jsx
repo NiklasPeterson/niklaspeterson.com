@@ -59,7 +59,7 @@ export default function About() {
 
         <div className="relative h-100 w-full overflow-hidden rounded-2xl sm:w-[320px] sm:min-w-80 md:rounded-3xl">
           <Image
-            src="/media/niklas-peterson-32e2a7d67acc.jpg"
+            src="/media/niklas-peterson-50949cf7c990.jpg"
             alt="Picture of Niklas Peterson"
             fill={true}
             sizes="(max-width: 639px) calc(100vw - 32px), 320px"
