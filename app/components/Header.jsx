@@ -28,7 +28,7 @@ export default function Header() {
       <p className="max-w-4xl text-xl text-pretty md:text-2xl">
         I’m Niklas Peterson, a product designer and creator from Sweden.
         Most recently, I was a{" "}
-        <span className="font-semibold text-primary">
+        <span className="font-medium text-primary">
           Staff Product Designer at LottieFiles
         </span>
         .

@@ -19,7 +19,7 @@ export default function About() {
           <div className="flex flex-col gap-5 text-lg leading-normal text-pretty md:text-xl">
             <p>
               I&apos;m{" "}
-              <span className="font-semibold text-primary">
+              <span className="font-medium text-primary">
                 Niklas Peterson
               </span>
               , a product designer who likes working where design, technology,
@@ -39,7 +39,7 @@ export default function About() {
               <a
                 href="https://apps.apple.com/app/hydrify/id6450311759"
                 target="_blank"
-                className="inline-block font-semibold text-primary underline"
+                className="inline-block font-medium text-primary underline"
               >
                 Hydrify
               </a>{" "}
@@ -47,7 +47,7 @@ export default function About() {
               <a
                 href="https://apps.apple.com/app/titls/id1579078964"
                 target="_blank"
-                className="inline-block font-semibold text-primary underline"
+                className="inline-block font-medium text-primary underline"
               >
                 Titls
               </a>

@@ -134,7 +134,7 @@ const HoverThumbnail = ({
           className="h-full w-full object-cover"
         />
       </span>
-      <span className="font-semibold text-primary">{text}</span>
+      <span className="font-medium text-primary">{text}</span>
       <AnimatePresence>
         {hovered &&
           images.map((imageSrc, index) => (
